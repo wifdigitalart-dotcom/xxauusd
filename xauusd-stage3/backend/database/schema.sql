@@ -1,0 +1,8 @@
+
+CREATE TABLE signals(
+ id INTEGER PRIMARY KEY,
+ symbol TEXT,
+ signal TEXT,
+ confidence INTEGER,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
